@@ -680,7 +680,7 @@
       }
     },
     "extra_packages": {
-      "hawser": "0.1.0"
+      "hawser": "0.1.1"
     }
   },
   "packages": {
@@ -971,8 +971,8 @@
     },
     "hawser": {
       "type": "registry",
-      "version": "0.1.0",
-      "integrity": "sha256-9E4U0ZH9U7SZhJK8lQFt3t9p8eOhOeV1xPapADgUvNk=",
+      "version": "0.1.1",
+      "integrity": "sha256-LkH4baZX4TlJWx2KnuuH/adjBNxgJ6HZ1c0lbkHepNo=",
       "dependencies": [
         "argonaut-core",
         "arrays",
